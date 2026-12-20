@@ -607,6 +607,14 @@
         "difficulty": 7
       },
       {
+        "slug": "baffling-birthdays",
+        "name": "Baffling Birthdays",
+        "uuid": "07082d28-7689-4c2b-a613-3087031a4b39",
+        "practices": [],
+        "prerequisites": [],
+        "difficulty": 8
+      },
+      {
         "slug": "book-store",
         "name": "Book Store",
         "uuid": "a01d25e1-021c-40ed-983e-fdda79556aaa",
